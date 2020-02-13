@@ -52,15 +52,19 @@ Create API key access Store
 
 ## 2. Create key store app android
 - Create keystore
-    keytool -genkey -v -keystore nameKey.keystore -keyalg RSA -keysize 2048 -validity 10000 -alias name_alias_key
 
+```
+    keytool -genkey -v -keystore nameKey.keystore -keyalg RSA -keysize 2048 -validity 10000 -alias name_alias_key
+```
 
 - Create file key.properties
+
+```
     storePassword=password
     keyPassword=password
     keyAlias=name_alias_key
     storeFile=nameKey.keystore
-
+```
 
 ## 3. Setup code magic 
 
@@ -70,10 +74,12 @@ Create API key access Store
 
 **Setup variable environment**
 
+```
     FCI_KEY_ALIAS
     FCI_KEYSTORE_PASSWORD
     FCI_KEY_PASSWORD
     FCI_KEYSTORE_FILE
+```
 
 ![image](https://user-images.githubusercontent.com/19247680/74403015-737ecd80-4e58-11ea-935f-4bf71eb3282d.png)
 
@@ -111,9 +117,12 @@ Create API key access Store
 
 
 - Add script 
+
+```
     #!/usr/bin/env sh
     set -e # exit on first failed commandset
     echo $FCI_KEYSTORE_FILE | base64 --decode > $FCI_BUILD_DIR/nameKey.keystore
+```
 
 ![image](https://user-images.githubusercontent.com/19247680/74403259-36670b00-4e59-11ea-9ee8-b4cabdb2b25e.png)
 
