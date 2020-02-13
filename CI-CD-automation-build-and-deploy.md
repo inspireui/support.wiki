@@ -4,6 +4,7 @@ Create API key access Store
 ## 1. Create google service account and download file credenticials 
 
  **Step 1:** In Google Play Console, navigate to Settings > API access.
+
  **Step 2:** Click on the **Create Service Account** button.
 
 ![image](https://user-images.githubusercontent.com/19247680/74402238-37e30400-4e56-11ea-9c4e-a3d115fce68d.png)
@@ -45,12 +46,15 @@ Create API key access Store
 ![image](https://user-images.githubusercontent.com/19247680/74402793-dcb21100-4e57-11ea-9679-81f59482126b.png)
 
 - Click **GRANT ACCESS**
+
 ![image](https://user-images.githubusercontent.com/19247680/74402888-17b44480-4e58-11ea-8312-2688028771c9.png)
 
 - Choose Role is **Release manager** and **Add an app.** Final click **ADD USER** 
+
 ![image](https://user-images.githubusercontent.com/19247680/74402948-46321f80-4e58-11ea-8760-b93d9b86c636.png)
 
 ## 2. Create key store app android
+
 - Create keystore
 
 ```
@@ -84,22 +88,31 @@ Create API key access Store
 ![image](https://user-images.githubusercontent.com/19247680/74403015-737ecd80-4e58-11ea-935f-4bf71eb3282d.png)
 
 
-- Create FCI_KEYSTORE_FILE 
-    - **by terminal** 
-        -  run  command:
+**Create FCI_KEYSTORE_FILE** 
+
+***By terminal*** 
+
+- Step 1: run  command:
+
+```
     openssl base64 -in <nameKey.keystore> -out <reuslt.txt>
-        - After run comment, open file result.txt and copy content add to FCI_KEYSTORE_FILE in codemagic
-    - **by codemagic** 
-        - Step 1: Open the project settings page in codemagic and do the following:
+```
+
+- Step 2: After run comment, open file result.txt and copy content add to FCI_KEYSTORE_FILE in codemagic
+
+
+***By codemagic*** 
+
+- Step 1: Open the project settings page in codemagic and do the following:
         
 
 ![CLick to Encrypt environment variable](https://user-images.githubusercontent.com/19247680/74403116-ce182980-4e58-11ea-8959-a632be95dafb.png)
 
-        - Step 2: Choose a file keystore of android 
+- Step 2: Choose a file keystore of android 
     
 ![image](https://user-images.githubusercontent.com/19247680/74403167-f011ac00-4e58-11ea-8c7c-dcaf74a372ec.png)
 
-        - Step 3: copy data after encode file keystore 
+- Step 3: copy data after encode file keystore 
         
 ![image](https://user-images.githubusercontent.com/19247680/74403189-061f6c80-4e59-11ea-924d-16a3ac7c9df6.png)
 
