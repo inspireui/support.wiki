@@ -1,3 +1,5 @@
+Issue: Fix "white screen" error when building applications in the IOS simulator
+
 Step 1: call `flutter clean`
 
 Step 2: Go to the ios folder in the project, open the file `Runner.xcworkspace` with xcode.
