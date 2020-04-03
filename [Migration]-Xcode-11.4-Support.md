@@ -1,4 +1,4 @@
-## Issue: Fix "white screen" error when building applications in the IOS simulator
+## Issue: Fix "white screen" error when building applications in the IOS simulator
 ## Ticket:
  https://github.com/inspireui/support/issues/2503
 
