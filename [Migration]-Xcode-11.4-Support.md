@@ -1,5 +1,8 @@
 ## Issue: Fix "white screen" error when building applications in the IOS simulator
+## Ticket:
+ https://github.com/inspireui/support/issues/2503
 
+## Solution: 
 Step 1: call `flutter clean`
 
 Step 2: Go to the ios folder in the project, open the file `Runner.xcworkspace` with xcode.
@@ -20,5 +23,4 @@ Step 4: Modify Thin Binary to:
 Step 5: Run Build in Xcode 
 
 
-## Ticket:
-https://github.com/inspireui/support/issues/2503
+
