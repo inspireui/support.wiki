@@ -22,3 +22,5 @@ Step 5: Modify Thin Binary to:
 Step 6: Run Build in Xcode 
 
 
+## Ticket:
+https://github.com/inspireui/support/issues/2503
