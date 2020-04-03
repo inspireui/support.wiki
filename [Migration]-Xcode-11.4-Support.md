@@ -1,4 +1,4 @@
-Issue: Fix "white screen" error when building applications in the IOS simulator
+## Issue: Fix "white screen" error when building applications in the IOS simulator
 
 Step 1: call `flutter clean`
 
