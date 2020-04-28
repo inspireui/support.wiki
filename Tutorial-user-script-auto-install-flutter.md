@@ -17,7 +17,7 @@ Script Auto install Flutter will help you automatically check and install Flutte
 
 - Check and install Flutter
 
-### Path of script
+### Path of script in project
 
 ```
 tools/install_flutter.sh
