@@ -1,5 +1,7 @@
 # Script to automatically check and install flutter
-
+```
+Flutter channel stable 
+```
 Script Auto install Flutter will help you automatically check and install Flutter.
 
 ### Requirements:
