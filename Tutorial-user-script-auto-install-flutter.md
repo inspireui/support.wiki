@@ -81,4 +81,4 @@ After installation is completed, please turn off and reopen the terminal to run 
 Note:
 - Script will automatically create DevTool folder in home directory to save Android SDK and Flutter on your computer.
 
-- The script automatically saves the flutter path and android tool to bash_profile so you can call them conveniently in the terminal. If you need to edit them, please open the .bash_profile file in the Home directory (/Users/<user-name>) to correct it.
+- The script automatically saves the flutter path and android tool to bash_profile so you can call them conveniently in the terminal. If you need to edit them, please open the .bash_profile file in the Home directory (/Users/[user-name]) to correct it.
