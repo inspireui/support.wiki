@@ -33,6 +33,8 @@
 
 - This step is already included in the FluxStore source, but it seems to be obsolete. 
 - You can fix it by removing some unnecessary code. The result will look like this
+
+```
     import UIKit
     import Flutter
     import GoogleMaps
@@ -51,7 +53,7 @@
         return super.application(application, didFinishLaunchingWithOptions: launchOptions)
       }
     }
-    
+```
 
 
 - click `Next` to continue
