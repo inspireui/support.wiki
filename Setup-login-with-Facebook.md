@@ -1,7 +1,7 @@
 
 # 1. Setup for IOS
 
-**Step 1: Visit https://developers.facebook.com and create your application**
+**Step 1: Open https://developers.facebook.com and create your application**
 
 ![](https://paper-attachments.dropbox.com/s_09BE61ABE23868C36D07B712C7C9BCFBEFC7D29593BFE8941CFAAA0B872367EA_1588767225997_image.png)
 
