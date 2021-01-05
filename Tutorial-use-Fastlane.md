@@ -88,11 +88,11 @@
 
 - After completing the above setup steps, you can also use fastlane quickly using the script available in the FluxStore (provided you do not change the lane name in Fastfile but only update your application information. )
 
-`bash fastlane.sh`
+`bash fastlane.sh --android`
 
 ```
 ## Use script fastlane
-Usage: bash fastlane.sh <options>
+Usage: bash fastlane.sh <option>
 
 Script build and upload to Firebase or Store with Fastlane.
 Options: 
