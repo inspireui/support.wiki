@@ -1,5 +1,3 @@
-# CI Upload build Android to Firebase Distribute and Play Store
-
 
 # 1. Install
 - install Firebase CLI
