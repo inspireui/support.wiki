@@ -49,3 +49,5 @@
 - Choose Role is **Release manager** and **Add an app.** Final click **ADD USER** 
 
 ![image](https://user-images.githubusercontent.com/19247680/74402948-46321f80-4e58-11ea-8760-b93d9b86c636.png)
+
+- Done
