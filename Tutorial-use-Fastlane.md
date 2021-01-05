@@ -86,3 +86,19 @@
 
     bundle exec fastlane android <name_of_lane_upload_store>
 
+- After completing the above setup steps, you can also use fastlane quickly using the script available in the FluxStore (provided you do not change the lane name in Fastfile but only update your application information. )
+
+`bash fastlane.sh`
+
+```
+## Use script fastlane
+Usage: bash fastlane.sh <options>
+
+Script build and upload to Firebase or Store with Fastlane.
+Options: 
+
+-h,--help       display this usage message and exit
+--android       Only build Android, then upload them to Firebase and Play Store (alpha test)
+--android-dev   Only build Android, then upload them to Firebase  
+--android-prod  Only build Android, then upload them to Play Store (alpha test)
+```
