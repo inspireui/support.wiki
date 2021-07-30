@@ -15,8 +15,8 @@
     {
         "type": "woo",
         "url": "https://mstore.io",
-        "consumerKey": "ck_c16d601d14a44c8080418c1ab9336b72ae8faff2",
-        "consumerSecret": "cs_1c11c4d0ee3bef861421bf3622f20f6b49c8497a",
+        "consumerKey": "ck_c16dab9336b72ae8faff2",
+        "consumerSecret": "cs_1c11c22f20f6b49c8497a",
         "blog": "https://mstore.io", 
         "forgetPassword": "https://mstore.io/wp-login.php?action=lostpassword"
     }
